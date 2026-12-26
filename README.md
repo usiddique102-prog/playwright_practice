@@ -16,3 +16,4 @@ Python, Playwright, pytest, Page Object Model
 pip install pytest-playwright
 playwright install
 pytest --headed
+complete checkout
