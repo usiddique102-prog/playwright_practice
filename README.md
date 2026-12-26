@@ -17,3 +17,4 @@ pip install pytest-playwright
 playwright install
 pytest --headed
 complete checkout
+- API tests (GET, POST)
